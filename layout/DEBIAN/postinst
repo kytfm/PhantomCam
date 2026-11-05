@@ -1,0 +1,17 @@
+#!/bin/bash
+mkdir -p /var/mobile/Library/PhantomCam
+chown -R mobile:mobile /var/mobile/Library/PhantomCam 2>/dev/null
+chmod 755 /var/mobile/Library/PhantomCam 2>/dev/null
+
+chown root:wheel /usr/bin/PhantomCamHelper 2>/dev/null
+chmod 755 /usr/bin/PhantomCamHelper 2>/dev/null
+
+killall -9 PhantomCamHelper 2>/dev/null
+launchctl load /Library/LaunchDaemons/com.phantomcam.helper.plist 2>/dev/null
+
+uicache -p /Applications/PhantomCam.app >/dev/null 2>&1
+
+# respring so freshly launched apps pick up the tweak
+killall -9 SpringBoard 2>/dev/null
+
+exit 0

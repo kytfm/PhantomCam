@@ -1,0 +1,9 @@
+Package: com.phantomcam.phantomcam
+Name: PhantomCam
+Version: 1.1.0
+Architecture: iphoneos-arm
+Description: Virtual camera tweak — replace your camera feed with a gallery video, still photo or a live PC stream, in every app. iOS 15-17 (Dopamine rootful).
+Maintainer: PhantomCam
+Author: PhantomCam
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)

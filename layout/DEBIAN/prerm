@@ -1,0 +1,4 @@
+#!/bin/bash
+launchctl unload /Library/LaunchDaemons/com.phantomcam.helper.plist 2>/dev/null
+killall -9 PhantomCamHelper 2>/dev/null
+exit 0
