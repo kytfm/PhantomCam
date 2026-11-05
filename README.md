@@ -152,7 +152,7 @@ networks. First run needs ffmpeg installed (`winget install ffmpeg`).*
 
 ```bash
 # Linux or macOS with Theos (https://theos.dev)
-git clone --recursive https://github.com/<you>/PhantomCam
+git clone --recursive https://github.com/forgames115/PhantomCam
 cd PhantomCam
 export THEOS=~/theos
 make package FINALPACKAGE=1
